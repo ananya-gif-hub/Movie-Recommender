@@ -1,0 +1,17 @@
+
+import streamlit as st
+from recommender import recommend
+
+
+st.title("Movie Recommendation System")
+
+movie = st.text_input(
+    "Enter Movie Name"
+)
+
+if st.button("Recommend"):
+    
+    results = recommend(movie)
+
+    for m in results:
+        st.write(m)
