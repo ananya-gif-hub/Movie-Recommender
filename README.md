@@ -4,7 +4,9 @@ A content-based movie recommendation system using TF-IDF vectorization and cosin
 
 ## Live demo
 
-Deployment pending; the live link will be added after testing.
+[Try the live Movie Recommender](https://ananya-movie-recommender.streamlit.app/)
+
+The deployed catalog contains 9,737 unique movie titles.
 
 ## Features
 
